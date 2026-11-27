@@ -1,6 +1,6 @@
-# Hi, I'm Md. Readion Islam Razon 👋
+# Hi, I'm Md. Readion Islam Razon
 
-🎓 **Prospective Ph.D. Applicant** in Statistics · Machine Learning · Explainable AI
+🎓 **Research Interest** in Statistics · Machine Learning · Explainable AI
 
 **M.S. in Statistics, HSTU (expected Dec 2026)** · **Research Assistant, [CeMRD](https://cemrd.org/)** · **Founder & CEO, Uexcel** · Tangail, Bangladesh
 
